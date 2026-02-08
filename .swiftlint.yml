@@ -1,0 +1,40 @@
+disabled_rules:
+  - trailing_comma # Allow trailing commas for better git diffs
+  - identifier_name # Allow shorter names like 'ui' and test functions with underscores
+  - force_cast # Allow force casts in tests
+  - force_try # Allow force try in tests
+  - redundant_optional_initialization # Swift 6 sometimes requires explicit nil initialization
+  - explicit_self # Let SwiftFormat handle self usage consistently
+  - opening_brace # Let SwiftFormat handle brace formatting to avoid conflicts
+
+opt_in_rules:
+  - empty_count
+  - empty_string
+
+excluded:
+  - Derived
+  - .build
+  - build
+  - build-test
+  - Package.swift
+  - VibeMeter.xcodeproj
+  - VibeMeter.xcworkspace
+
+line_length:
+  warning: 120
+  error: 200
+  ignores_comments: true
+  ignores_urls: true
+
+file_length:
+  warning: 600
+  error: 1000
+
+function_body_length:
+  warning: 60
+  error: 150
+
+type_body_length:
+  warning: 400
+  error: 600
+
